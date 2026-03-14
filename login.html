@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="login-page">
+    <div class="container">
+        <!-- 좌측 로그인 패널 -->
+        <div class="left-panel">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo" class="logo-image">
+            </div>
+            
+            <div style="margin-left: 70px;">
+                <h1>Login</h1>
+                <p class="welcome">Welcome</p>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>ID</label>
+                        <input type="text" id="idInput" placeholder="Please enter your ID" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="password" placeholder="Please enter your password" required>
+                    </div>
+
+                    <button type="submit" class="login-btn" style="display: block; margin: 0 auto;">
+                        Login
+                        <span class="spinner"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- 우측 애니메이션 패널 -->
+        <div class="right-panel">
+            <div class="ultra-text">
+                <img src="images/ultra.png" alt="Ultra" class="ultra-image">
+            </div>
+            <div class="fist-container">
+                <img src="images/punch.png" alt="Fist" class="fist-image">
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
